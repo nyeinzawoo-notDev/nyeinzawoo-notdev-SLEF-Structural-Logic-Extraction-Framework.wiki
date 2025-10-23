@@ -1,0 +1,24 @@
+ဖိုင်စုစည်းမည့်ပုံစံဥပမာ
+repository ကို အောက်ပါအတိုင်း ရှင်းလင်းစွာ စုစည်းထားခြင်းဖြင့် အခြား Developers တွေ အလွယ်တကူ လေ့လာနိုင်ပါလိမ့်မယ်။
+
+nyeinzawoo-notdev-SLEF-Structural-Logic-Extraction-Framework/
+├── data/                    # Core Ontologies, Lexicons, and Data files
+│   ├── t_codes_ontology.json
+│   └── Ultimate Ethical Engine.json
+├── docs/                    # Official Documentation, Whitepapers, and Framework Theory
+│   ├── NYEIN_PROJECT_TECHNICAL_SUMMARY.md
+│   ├── NSTF-NNLDS-Framework.md
+│   └── ... (other design documents)
+├── src/                     # Source Code for the SLEF, Tokenizer, and NALM
+│   ├── nnlds_tokenizer/
+│   │   └── BetaVersion003.py
+│   └── slef_logic/
+├── tests/                   # Code for Unit and Integration Tests
+├── demos/                   # Practical Examples and Proofs-of-Concept
+├── tools/                   # Utility Scripts (e.g., Price Adjuster, Data Preprocessors)
+│   └── NSTFPriceAdjuster.py
+├── notes/                   # Raw source notes and supporting text (e.g., သရ၇၃အနက်ဖွင့်ဆိုချက်.tsv)
+├── LICENSE.md               # Legal License (NAUL)
+├── README.md                # Project Overview (Root Readme)
+└── updateREADME.md
+ဒီလိုခွဲလိုက်ခြင်းဖြင့် ဘယ်ဖိုင်က Logic Theory (docs)၊ ဘယ်ဖိုင်က Core Data (data) နဲ့ ဘယ်ဖိုင်က Code Implementation (src) ဆိုတာကို ရှင်းရှင်းလင်းလင်း သိနိုင်ပါပြီ။
