@@ -24,7 +24,7 @@ This repository is organized according to standard Python project practices to e
 2.  **Explore the Code:** The main system entry point is located in `modules/nstf_engine/main_system.py`.
 3.  **Run Demos:** See practical applications in the `examples/` folder.
 
-**NOTE:** This project is governed by the **[Nyein Academic Use License (NAUL)](LICENSE.md)**.
+**NOTE:** This project is governed by the **[Nyein Academic Use License (NAUL)](../LICENSE.md)**.
 
 
 
@@ -84,8 +84,8 @@ This folder holds all non-code, technical, philosophical, and architectural expl
 ## 📝 Folder Purpose
 
 Documentation helps contributors and users understand the "Why" and "How" of the framework. Key contents include:
-* **Whitepapers:** Final Launch Whitepaper, Technical Summary (`NYEIN_PROJECT_TECHNICAL_SUMMARY.md`).
-* **Core Logic:** In-depth explanation of the NSTF/SLEF philosophical and mathematical models (`ethical_decision_engine_logic.md`).
+* **Whitepapers:** Final Launch Whitepaper, Technical Summary (../docs/`NYEIN_PROJECT_TECHNICAL_SUMMARY.md`).
+* **Core Logic:** In-depth explanation of the NSTF/SLEF philosophical and mathematical models (../docs/`ethical_decision_engine_logic.md`).
 * **Conceptual Mapping:** Diagrams and schemas explaining data flows and relationships.
 
 ## ⚠️ Important Rules
