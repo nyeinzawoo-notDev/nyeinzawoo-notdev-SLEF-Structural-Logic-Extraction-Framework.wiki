@@ -20,7 +20,7 @@ This repository is organized according to standard Python project practices to e
 
 ## 🚀 Getting Started
 
-1.  **Read the Logic:** Start with the **[NSTF Ethical Decision Engine Logic](docs/ethical_decision_engine_logic.md)** for a deep dive into the framework's philosophy.
+1.  **Read the Logic:** Start with the **[NSTF Ethical Decision Engine Logic](../docs/ethical_decision_engine_logic.md)** for a deep dive into the framework's philosophy.
 2.  **Explore the Code:** The main system entry point is located in `modules/nstf_engine/main_system.py`.
 3.  **Run Demos:** See practical applications in the `examples/` folder.
 
