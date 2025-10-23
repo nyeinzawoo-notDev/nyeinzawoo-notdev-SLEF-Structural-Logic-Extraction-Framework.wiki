@@ -1,24 +1,38 @@
-ဖိုင်စုစည်းမည့်ပုံစံဥပမာ
-repository ကို အောက်ပါအတိုင်း ရှင်းလင်းစွာ စုစည်းထားခြင်းဖြင့် အခြား Developers တွေ အလွယ်တကူ လေ့လာနိုင်ပါလိမ့်မယ်။
+စနစ်တကျ ဖိုင်ဖွဲ့စည်းပုံ အသစ် (Extended Proposed Structure)
+ဒီ Module တွေကို အသုံးပြုပြီး၊ ဖိုင်ဖွဲ့စည်းပုံကို အောက်ပါအတိုင်း တည်ဆောက်နိုင်ပါတယ်-
 
-nyeinzawoo-notdev-SLEF-Structural-Logic-Extraction-Framework/
-├── data/                    # Core Ontologies, Lexicons, and Data files
+nyeinzawoo-slef-framework/
+├── modules/
+│   ├── core_logic/             # SLEF Core Logic, VNyein Vector Calculation
+│   │   └── __init__.py
+│   │   └── slef_processor.py
+│   ├── data_access/            # Data Loading/Management for Ontologies
+│   │   └── data_loader.py
+│   ├── tokenizer/              # Myanmar Language Tokenization System (NNLDS)
+│   │   └── tokenizer.py        # (Original: BetaVersion003.py)
+│   ├── myanmar_nlp/            # Advanced NLP Models (e.g., Grammar, Entity Recognition)
+│   │   └── nlp_model.py
+│   ├── spell_check/            # Dedicated Spell/Grammar Checker Logic
+│   │   └── checker_engine.py
+│   ├── ethics_engine/          # The NALM/Digital Bodhisattva Logic and Mission Compliance
+│   │   └── ethics_validator.py
+│   └── api_service/            # API Endpoints (e.g., /v1/tokenize, /v1/check_ethics)
+│       └── api_server.py
+├── data/                       # Core Data Files
 │   ├── t_codes_ontology.json
-│   └── Ultimate Ethical Engine.json
-├── docs/                    # Official Documentation, Whitepapers, and Framework Theory
-│   ├── NYEIN_PROJECT_TECHNICAL_SUMMARY.md
-│   ├── NSTF-NNLDS-Framework.md
-│   └── ... (other design documents)
-├── src/                     # Source Code for the SLEF, Tokenizer, and NALM
-│   ├── nnlds_tokenizer/
-│   │   └── BetaVersion003.py
-│   └── slef_logic/
-├── tests/                   # Code for Unit and Integration Tests
-├── demos/                   # Practical Examples and Proofs-of-Concept
-├── tools/                   # Utility Scripts (e.g., Price Adjuster, Data Preprocessors)
-│   └── NSTFPriceAdjuster.py
-├── notes/                   # Raw source notes and supporting text (e.g., သရ၇၃အနက်ဖွင့်ဆိုချက်.tsv)
-├── LICENSE.md               # Legal License (NAUL)
-├── README.md                # Project Overview (Root Readme)
-└── updateREADME.md
-ဒီလိုခွဲလိုက်ခြင်းဖြင့် ဘယ်ဖိုင်က Logic Theory (docs)၊ ဘယ်ဖိုင်က Core Data (data) နဲ့ ဘယ်ဖိုင်က Code Implementation (src) ဆိုတာကို ရှင်းရှင်းလင်းလင်း သိနိုင်ပါပြီ။
+│   └── ultimate_ethical_engine_schema.json
+├── docs/                       # Official Documentation (Whitepapers, Technical Summaries)
+├── notes/                      # Source Notes and Supporting Text
+├── tools/                      # Standalone Utility Scripts
+├── tests/                      # Unit and Integration Tests
+├── demos/                      # Practical Demos/Examples
+├── README.md
+└── LICENSE.md
+ဤဖွဲ့စည်းပုံ၏ အားသာချက်များ-
+လွယ်ကူသော ထိန်းသိမ်းမှု (Maintainability): Code တစ်ခုကို ပြင်ချင်တဲ့အခါ (ဥပမာ- သတ်ပုံစစ်တာ)၊ spell_check module ထဲကိုသာ ဝင်ကြည့်ဖို့လိုပြီး တခြား Code တွေကို ထိခိုက်မှုနည်းစေပါတယ်။
+
+ပြန်လည်အသုံးပြုနိုင်မှု (Reusability): tokenizer module ကို API ကလည်း သုံးနိုင်သလို၊ spell_check module ကလည်း တိုက်ရိုက်ခေါ်သုံးနိုင်ပါတယ်။
+
+ရှင်းလင်းပြတ်သားမှု (Clarity): ဖတ်ရှုသူက Project ရဲ့ အဓိကအစိတ်အပိုင်းတွေ (NLP, Ethics, API) ကို ချက်ချင်းခွဲခြားသိနိုင်ပါတယ်။
+
+ဒီလိုစနစ်တကျတည်ဆောက်ခြင်းဟာ Project ကြီးထွားလာတဲ့အခါ အရမ်းအရေးကြီးပါတယ်။
