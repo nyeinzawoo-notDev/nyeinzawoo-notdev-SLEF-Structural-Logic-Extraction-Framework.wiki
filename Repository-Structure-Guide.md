@@ -24,7 +24,7 @@ This repository is organized according to standard Python project practices to e
 2.  **Explore the Code:** The main system entry point is located in `modules/nstf_engine/main_system.py`.
 3.  **Run Demos:** See practical applications in the `examples/` folder.
 
-**NOTE:** This project is governed by the **[Nyein Academic Use License (NAUL)](../LICENSE.md)**.
+**NOTE:** This project is governed by the **[Nyein Academic Use License (NAUL)](LICENSE.md)**.
 
 
 
